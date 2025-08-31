@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "eddie-cf581",
+    "dev": "eddie-dev-82d4e"
+  },
+  "targets": {},
+  "etags": {}
+}
